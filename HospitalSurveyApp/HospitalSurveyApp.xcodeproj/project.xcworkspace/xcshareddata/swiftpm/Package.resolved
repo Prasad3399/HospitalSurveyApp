@@ -1,0 +1,15 @@
+{
+  "originHash" : "4c79df0f0310e5755ddf35210693110164471716758fa4e809f669a57354d69f",
+  "pins" : [
+    {
+      "identity" : "queuekit",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/hakkiai/QueueKit",
+      "state" : {
+        "branch" : "main",
+        "revision" : "fbc9e69f05cb469c6b55015104846e214b4dbc55"
+      }
+    }
+  ],
+  "version" : 3
+}
